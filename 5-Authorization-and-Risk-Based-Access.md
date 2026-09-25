@@ -118,4 +118,4 @@ Modern authorization is often **risk-based** and **adaptive**.
 
 ---
 
-[Previous: Authentication and SSO](/wiki/4-Authentication-and-Single-Sign-On) | [Next: Privileged Access Management](/wiki/6-Privileged-Access-Management)
+[Previous: Authentication and SSO](4-Authentication-and-Single-Sign-On) | [Next: Privileged Access Management](6-Privileged-Access-Management)
