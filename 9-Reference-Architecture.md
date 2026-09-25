@@ -164,4 +164,4 @@ The next domain in the series is **endpoint security**.
 
 ---
 
-[Previous: Federation, Enterprise IAM, and CIAM](/wiki/8-Federation-Enterprise-and-CIAM) | [Back to Home](/wiki/README)
+[Previous: Federation, Enterprise IAM, and CIAM](8-Federation-Enterprise-and-CIAM) | [Back to Home](README)
