@@ -70,4 +70,4 @@ The next page explains the foundation layer of IAM.
 
 ---
 
-[Previous: Home](wiki/README) | [Next: IAM Foundations](wiki/2-IAM-Foundations)
+[Previous: Home](README) | [Next: IAM Foundations](2-IAM-Foundations)
