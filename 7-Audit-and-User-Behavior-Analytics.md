@@ -141,4 +141,4 @@ Good audit combines:
 
 ---
 
-[Previous: Privileged Access Management](/wiki/6-Privileged-Access-Management) | [Next: Federation, Enterprise IAM, and CIAM](/wiki/8-Federation-Enterprise-and-CIAM)
+[Previous: Privileged Access Management](6-Privileged-Access-Management) | [Next: Federation, Enterprise IAM, and CIAM](8-Federation-Enterprise-and-CIAM)
