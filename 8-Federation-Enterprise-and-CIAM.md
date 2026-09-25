@@ -137,4 +137,4 @@ Federation allows identity to cross security domains in a controlled, standards-
 
 ---
 
-[Previous: Audit and User Behavior Analytics](/wiki/7-Audit-and-User-Behavior-Analytics) | [Next: Reference Architecture](/wiki/9-Reference-Architecture)
+[Previous: Audit and User Behavior Analytics](7-Audit-and-User-Behavior-Analytics) | [Next: Reference Architecture](9-Reference-Architecture)
