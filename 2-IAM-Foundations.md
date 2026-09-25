@@ -172,4 +172,4 @@ Without this foundation, authentication, authorization, and audit become much ha
 
 ---
 
-[Previous: Introduction](/wiki/1-Introduction) | [Next: Administration / Identity Governance](/wiki/3-Administration-Identity-Governance)
+[Previous: Introduction](1-Introduction) | [Next: Administration / Identity Governance](3-Administration-Identity-Governance)
