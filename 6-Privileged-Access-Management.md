@@ -159,4 +159,4 @@ A good PAM system provides:
 
 ---
 
-[Previous: Authorization and Risk-Based Access](/wiki/5-Authorization-and-Risk-Based-Access) | [Next: Audit and User Behavior Analytics](/wiki/7-Audit-and-User-Behavior-Analytics)
+[Previous: Authorization and Risk-Based Access](5-Authorization-and-Risk-Based-Access) | [Next: Audit and User Behavior Analytics](7-Audit-and-User-Behavior-Analytics)
