@@ -191,4 +191,4 @@ The strongest modern approach is:
 
 ---
 
-[Previous: Administration / Identity Governance](wiki/3-Administration-Identity-Governance) | [Next: Authorization and Risk-Based Access](wiki/5-Authorization-and-Risk-Based-Access)
+[Previous: Administration / Identity Governance](3-Administration-Identity-Governance) | [Next: Authorization and Risk-Based Access](5-Authorization-and-Risk-Based-Access)
