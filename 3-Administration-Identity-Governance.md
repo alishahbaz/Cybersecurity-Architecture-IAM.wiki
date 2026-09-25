@@ -202,4 +202,4 @@ The most important security outcome is often **efficient de-provisioning**.
 
 ---
 
-[Previous: IAM Foundations](wiki/2-IAM-Foundations) | [Next: Authentication and SSO](wiki/4-Authentication-and-Single-Sign-On)
+[Previous: IAM Foundations](wiki/2-IAM-Foundations) | [Next: Authentication and SSO](4-Authentication-and-Single-Sign-On)
