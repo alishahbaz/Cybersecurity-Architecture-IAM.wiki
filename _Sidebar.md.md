@@ -1,6 +1,6 @@
 # Cybersecurity Architecture Wiki
 
-- [Home](wiki)
+- [Home](Home)
 - [1. Introduction to IAM](1-Introduction)
 - [2. IAM Foundations: Directories and Sync](2-IAM-Foundations)
 - [3. Administration / Identity Governance](3-Administration-Identity-Governance)
